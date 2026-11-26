@@ -1,0 +1,17 @@
+{
+    "cards": [
+        {
+            "id": 1,
+            "name": "Моя Картка",
+            "digits": "4242",
+            "color": "linear-gradient(135deg, #1A1C20 0%, #3C4048 100%)",
+            "initial_balance": 1500.0
+        }
+    ],
+    "transactions": [],
+    "user_profile": {
+        "name": "Ростислав",
+        "email": "888",
+        "phone": "+38030912730"
+    }
+}
